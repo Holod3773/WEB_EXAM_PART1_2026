@@ -2,3 +2,9 @@ npm run build
 npm start
 
 http://localhost:3000
+
+open docker
+
+docker build -t exam-library 
+
+docker run --rm -p 3000:3000 --env-file .env exam-library
